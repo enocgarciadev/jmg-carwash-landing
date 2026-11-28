@@ -1,12 +1,13 @@
-import { MapPin, Phone, Clock, ExternalLink, MessageCircle } from 'lucide-react'
+import { MapPin, Phone, Clock, ExternalLink, MessageCircle, Navigation } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
 import SocialLinks from './SocialLinks'
-import { LINKS } from '@/lib/links'
+import { LINKS, whatsappUrl } from '@/lib/links'
 import { useLanguage } from '../i18n/useLanguage'
 
 export default function LocationHours() {
   const { t } = useLanguage()
+  const whatsappHref = whatsappUrl(t('whatsapp.prefill'))
 
   const addressLines = t('location.address').split('\n')
 
@@ -36,21 +37,42 @@ export default function LocationHours() {
               />
             </div>
             <CardContent className="p-6">
-              <Button
-                variant="default"
-                size="lg"
-                asChild
-                className="w-full px-6 py-3 h-auto text-base font-semibold rounded-xl gap-2 group hover:bg-text-primary hover:scale-[1.02] hover:shadow-xl hover:shadow-primary/30 active:scale-[0.98]"
-              >
-                <a
-                  href={LINKS.mapsListing}
-                  target="_blank"
-                  rel="noopener noreferrer"
+              <p className="text-sm font-semibold text-primary mb-3">{t('location.getThere')}</p>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <Button
+                  variant="default"
+                  size="lg"
+                  asChild
+                  className="px-4 py-3 h-auto text-base font-semibold rounded-xl gap-2 group hover:bg-text-primary hover:shadow-xl hover:shadow-primary/30"
                 >
-                  <ExternalLink className="w-4 h-4 transition-transform duration-300 group-hover:rotate-12" />
-                  {t('location.mapButton')}
-                </a>
-              </Button>
+                  <a href={LINKS.mapsListing} target="_blank" rel="noopener noreferrer">
+                    <ExternalLink className="w-4 h-4" />
+                    {t('location.googleMaps')}
+                  </a>
+                </Button>
+                <Button
+                  variant="default"
+                  size="lg"
+                  asChild
+                  className="px-4 py-3 h-auto text-base font-semibold rounded-xl gap-2 hover:bg-text-primary hover:shadow-xl hover:shadow-primary/30"
+                >
+                  <a href={LINKS.appleMaps} target="_blank" rel="noopener noreferrer">
+                    <Navigation className="w-4 h-4" />
+                    {t('location.appleMaps')}
+                  </a>
+                </Button>
+                <Button
+                  variant="default"
+                  size="lg"
+                  asChild
+                  className="px-4 py-3 h-auto text-base font-semibold rounded-xl gap-2 hover:bg-text-primary hover:shadow-xl hover:shadow-primary/30"
+                >
+                  <a href={LINKS.waze} target="_blank" rel="noopener noreferrer">
+                    <Navigation className="w-4 h-4" />
+                    {t('location.waze')}
+                  </a>
+                </Button>
+              </div>
             </CardContent>
           </Card>
 
@@ -94,16 +116,17 @@ export default function LocationHours() {
                     </div>
                     <div>
                       <p className="text-text-light/70 text-sm font-medium mb-1">{t('location.phoneLabel')}</p>
-                      <a href={LINKS.phone} className="block text-text-light font-semibold transition-colors duration-300 hover:text-accent-bright">{t('location.phone')}</a>
-                      <a href={LINKS.phone2} className="block text-text-light font-semibold transition-colors duration-300 hover:text-accent-bright">{t('location.phone2')}</a>
+                      <a href={LINKS.phone} className="block text-text-light font-semibold transition-colors duration-300 hover:text-accent-bright">
+                        {t('location.callLabel')}: {t('location.phone')}
+                      </a>
                       <a
-                        href={LINKS.whatsapp}
+                        href={whatsappHref}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 mt-1 text-accent-bright text-sm font-medium hover:underline"
+                        className="inline-flex items-center gap-1.5 mt-1 text-accent-bright font-semibold hover:underline"
                       >
                         <MessageCircle className="w-4 h-4" />
-                        {t('location.whatsapp')}
+                        {t('location.whatsappLabel')}: {t('location.phoneWhatsapp')}
                       </a>
                     </div>
                   </div>

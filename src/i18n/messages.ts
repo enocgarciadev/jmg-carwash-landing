@@ -21,10 +21,10 @@ export const messages = {
 
     // Hero
     'hero.label': 'Kendall · Miami',
-    'hero.title': 'Lavado a mano.',
+    'hero.title': 'Lavado a mano en Kendall.',
     'hero.highlight': 'Cuidado al detalle.',
     'hero.subtitle':
-      'Exterior · Interior · Detailing. Llegas, dejas el carro y te vas tranquilo.',
+      'Hand car wash en Kendall, Miami. Exterior · Interior · Detailing. Llegas, dejas el carro y te vas tranquilo.',
     'hero.cta': 'Cómo llegar',
     'hero.address': '6776 SW 117th Ave · En la Westar',
     'hero.hours': 'Todos los días · 8 a. m. – 7 p. m.',
@@ -38,6 +38,29 @@ export const messages = {
     'work.photo2': 'Rines al detalle',
     'work.photo3': 'Interior: aspirado, tablero y vidrios',
     'work.more': 'Ver más en Instagram @jmgcarwashmiami',
+    'work.beforeAfterTitle': 'Antes y después',
+    'work.before': 'Antes',
+    'work.after': 'Después',
+    'work.beforeAlt': 'Espejo y costado de una camioneta Ford F-250 blanca con barro antes del lavado',
+    'work.afterAlt': 'La misma camioneta Ford F-250 blanca, limpia y brillante, después del lavado a mano',
+    'work.team': 'Nuestro equipo lavando un rin a mano',
+    'work.teamAlt': 'Lavador de JMG Carwash limpiando a mano el rin de un Honda Civic negro',
+
+    // Reviews
+    'reviews.title': 'Lo que dicen nuestros clientes',
+    'reviews.ratingLabel': '4,9 de 5 estrellas',
+    'reviews.rating': '4,9',
+    'reviews.count': '77 reseñas en Google',
+    'reviews.quote1':
+      'Muy buen fregado, bien rápidos porque trabajan 3 muchachos al mismo tiempo en tu carro y sin dejar detalles',
+    'reviews.quote2': 'Me encantó el servicio muy rápidos y excelente atención',
+    'reviews.quote3': 'Excelente servicio y limpieza a un precio razonable.',
+    'reviews.language': '',
+    'reviews.author1': 'Dariel G.',
+    'reviews.author2': 'Zara B.',
+    'reviews.author3': 'Briggitte M.',
+    'reviews.see': 'Ver reseñas en Google',
+    'reviews.leave': 'Déjanos tu reseña',
 
     // About
     'about.title': 'Así trabajamos',
@@ -110,13 +133,18 @@ export const messages = {
     'location.addressLabel': 'Dirección',
     'location.address': '6776 SW 117th Ave\nMiami, FL 33183',
     'location.reference': 'En la gasolinera Westar',
-    'location.phoneLabel': 'Teléfonos',
-    'location.whatsapp': 'Escríbenos por WhatsApp',
-    'location.phone': '(305) 992-9248',
-    'location.phone2': '(786) 337-2240',
+    'location.phoneLabel': 'Contacto',
+    'location.callLabel': 'Llamadas',
+    'location.whatsappLabel': 'WhatsApp',
+    'location.phone': '(786) 337-2240',
+    'location.phoneWhatsapp': '(305) 992-9248',
+    'location.getThere': 'Cómo llegar',
+    'location.googleMaps': 'Google Maps',
+    'location.appleMaps': 'Apple Maps',
+    'location.waze': 'Waze',
+    'whatsapp.prefill': 'Hola, vi su página web y quiero lavar mi carro',
     'location.footer':
       'Sin cita previa. Te atendemos en orden de llegada.',
-    'location.mapButton': 'Ver mapa grande',
     'location.iframeTitle': 'Ubicación JMG Carwash Corp',
 
     // FAQ
@@ -132,7 +160,7 @@ export const messages = {
     'faq.q5': '¿Lavan camionetas y camiones?',
     'faq.a5': 'Sí. Lavamos desde sedanes hasta camionetas full size, camiones grandes y camiones pesados.',
     'faq.q6': '¿Cómo los contacto?',
-    'faq.a6': 'Llámanos al (305) 992-9248 o al (786) 337-2240, o escríbenos por WhatsApp al (305) 992-9248. Te atendemos en español o en inglés.',
+    'faq.a6': 'Llámanos al (786) 337-2240 o escríbenos por WhatsApp al (305) 992-9248. Te atendemos en español o en inglés.',
 
     // Footer
     'footer.tagline': 'Lavado a mano. Cuidado al detalle. · Kendall · Miami',
@@ -140,9 +168,9 @@ export const messages = {
       '© {year} JMG Carwash Corp. Todos los derechos reservados.',
 
     // Meta
-    'meta.title': 'JMG Carwash Corp | Lavado a mano en Kendall, Miami',
+    'meta.title': 'JMG Carwash Corp | Lavado a mano (hand car wash) en Kendall, Miami',
     'meta.description':
-      'Lavado a mano en Kendall, Miami. Exterior · Interior · Detailing en la Westar, 6776 SW 117th Ave. Todos los días de 8 a. m. a 7 p. m. Ven hoy, sin cita.',
+      'Lavado a mano (hand car wash) en Kendall, Miami. Exterior · Interior · Detailing en la Westar, 6776 SW 117th Ave. Todos los días de 8 a. m. a 7 p. m. Ven hoy, sin cita.',
 
     // Mobile bottom bar
     'mobileBar.call': 'Llamar',
@@ -166,10 +194,10 @@ export const messages = {
 
     // Hero
     'hero.label': 'Kendall · Miami',
-    'hero.title': 'Hand washed.',
-    'hero.highlight': 'Detailed with care.',
+    'hero.title': 'Hand Car Wash',
+    'hero.highlight': 'in Kendall, Miami.',
     'hero.subtitle':
-      'Exterior · Interior · Detailing. Drop off your car and relax.',
+      'Hand washed, detailed with care. Exterior · Interior · Detailing. Drop off your car and relax.',
     'hero.cta': 'Get directions',
     'hero.address': '6776 SW 117th Ave · At the Westar',
     'hero.hours': 'Every day · 8 a.m. – 7 p.m.',
@@ -183,6 +211,29 @@ export const messages = {
     'work.photo2': 'Rims, detailed',
     'work.photo3': 'Interior: vacuum, dashboard and windows',
     'work.more': 'See more on Instagram @jmgcarwashmiami',
+    'work.beforeAfterTitle': 'Before and after',
+    'work.before': 'Before',
+    'work.after': 'After',
+    'work.beforeAlt': 'Mirror and side of a white Ford F-250 pickup covered in mud before the wash',
+    'work.afterAlt': 'The same white Ford F-250 pickup, clean and shiny after the hand wash',
+    'work.team': 'Our team hand washing a rim',
+    'work.teamAlt': 'JMG Carwash worker hand cleaning the rim of a black Honda Civic',
+
+    // Reviews
+    'reviews.title': 'What our customers say',
+    'reviews.ratingLabel': '4.9 out of 5 stars',
+    'reviews.rating': '4.9',
+    'reviews.count': '77 Google reviews',
+    'reviews.quote1':
+      'Muy buen fregado, bien rápidos porque trabajan 3 muchachos al mismo tiempo en tu carro y sin dejar detalles',
+    'reviews.quote2': 'Me encantó el servicio muy rápidos y excelente atención',
+    'reviews.quote3': 'Excelente servicio y limpieza a un precio razonable.',
+    'reviews.language': '(in Spanish)',
+    'reviews.author1': 'Dariel G.',
+    'reviews.author2': 'Zara B.',
+    'reviews.author3': 'Briggitte M.',
+    'reviews.see': 'See reviews on Google',
+    'reviews.leave': 'Leave us a review',
 
     // About
     'about.title': 'How we work',
@@ -256,13 +307,18 @@ export const messages = {
     'location.addressLabel': 'Address',
     'location.address': '6776 SW 117th Ave\nMiami, FL 33183',
     'location.reference': 'At the Westar gas station',
-    'location.phoneLabel': 'Phones',
-    'location.whatsapp': 'Message us on WhatsApp',
-    'location.phone': '(305) 992-9248',
-    'location.phone2': '(786) 337-2240',
+    'location.phoneLabel': 'Contact',
+    'location.callLabel': 'Calls',
+    'location.whatsappLabel': 'WhatsApp',
+    'location.phone': '(786) 337-2240',
+    'location.phoneWhatsapp': '(305) 992-9248',
+    'location.getThere': 'Get directions',
+    'location.googleMaps': 'Google Maps',
+    'location.appleMaps': 'Apple Maps',
+    'location.waze': 'Waze',
+    'whatsapp.prefill': 'Hi, I saw your website and want a car wash',
     'location.footer':
       'No appointment needed. First come, first served.',
-    'location.mapButton': 'View large map',
     'location.iframeTitle': 'JMG Carwash Corp Location',
 
     // FAQ
@@ -278,7 +334,7 @@ export const messages = {
     'faq.q5': 'Do you wash trucks?',
     'faq.a5': 'Yes. We wash everything from sedans to full-size pickups, large trucks and heavy trucks.',
     'faq.q6': 'How can I reach you?',
-    'faq.a6': 'Call (305) 992-9248 or (786) 337-2240, or message us on WhatsApp at (305) 992-9248. We speak Spanish and English.',
+    'faq.a6': 'Call (786) 337-2240 or message us on WhatsApp at (305) 992-9248. We speak Spanish and English.',
 
     // Footer
     'footer.tagline': 'Hand washed. Detailed with care. · Kendall · Miami',
