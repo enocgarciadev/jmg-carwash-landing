@@ -1,12 +1,13 @@
 import { Navigation, MessageCircle } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Separator } from '@/components/ui/separator'
-import { LINKS } from '@/lib/links'
+import { LINKS, whatsappUrl } from '@/lib/links'
 import { useLanguage } from '../i18n/useLanguage'
 
 // Misma composición que las portadas de Google y Facebook (Penpot): panel claro + foto con línea de marca cyan
 export default function Hero() {
   const { t } = useLanguage()
+  const whatsappHref = whatsappUrl(t('whatsapp.prefill'))
 
   return (
     <section
@@ -49,7 +50,7 @@ export default function Hero() {
               asChild
               className="px-7 py-4 h-auto text-base font-semibold rounded-xl gap-2 border-primary/20 text-primary hover:bg-primary/5"
             >
-              <a href={LINKS.whatsapp} target="_blank" rel="noopener noreferrer">
+              <a href={whatsappHref} target="_blank" rel="noopener noreferrer">
                 <MessageCircle className="w-5 h-5" />
                 {t('hero.whatsapp')}
               </a>

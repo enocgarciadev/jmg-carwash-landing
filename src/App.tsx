@@ -4,6 +4,7 @@ import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import ValueProposition from './components/ValueProposition'
 import WorkGallery from './components/WorkGallery'
+import Reviews from './components/Reviews'
 import ServicesMenu from './components/ServicesMenu'
 import Faq from './components/Faq'
 import LocationHours from './components/LocationHours'
@@ -28,6 +29,7 @@ function App() {
       <Hero />
       <ValueProposition />
       <WorkGallery />
+      <Reviews />
       <ServicesMenu />
       <Faq />
       <LocationHours />
