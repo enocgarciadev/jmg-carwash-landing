@@ -1,6 +1,4 @@
-import { MessageCircle } from 'lucide-react'
-import { LINKS, whatsappUrl } from '@/lib/links'
-import { useLanguage } from '../i18n/useLanguage'
+import { LINKS } from '@/lib/links'
 
 // lucide-react 1.x ya no trae íconos de marca: estos son los trazos que tenía antes
 const iconProps = {
@@ -14,7 +12,7 @@ const iconProps = {
   'aria-hidden': true,
 }
 
-const buildItems = (whatsappHref: string) => [
+const items = [
   {
     href: LINKS.instagram,
     label: 'Instagram @jmgcarwashmiami',
@@ -35,17 +33,9 @@ const buildItems = (whatsappHref: string) => [
       </svg>
     ),
   },
-  {
-    href: whatsappHref,
-    label: 'WhatsApp (305) 992-9248',
-    icon: <MessageCircle className="w-5 h-5" aria-hidden="true" />,
-  },
 ]
 
 export default function SocialLinks({ className = '' }: { className?: string }) {
-  const { t } = useLanguage()
-  const items = buildItems(whatsappUrl(t('whatsapp.prefill')))
-
   return (
     <ul className={`flex items-center gap-2 ${className}`}>
       {items.map(({ href, label, icon }) => (

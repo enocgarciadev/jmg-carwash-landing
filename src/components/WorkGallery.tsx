@@ -4,8 +4,8 @@ import type { TranslationKey } from '../i18n/messages'
 
 // Mismas fotos reales que los posts de Instagram/Facebook (Penpot · Contenido · Semanas 1–2)
 const photos: { src: string; captionKey: TranslationKey }[] = [
-  { src: '/images/trabajo-a-mano.webp', captionKey: 'work.photo1' },
-  { src: '/images/trabajo-rines.webp', captionKey: 'work.photo2' },
+  { src: '/images/trabajo-a-mano-2.webp', captionKey: 'work.photo1' },
+  { src: '/images/trabajo-rines-2.webp', captionKey: 'work.photo2' },
   { src: '/images/trabajo-interior.webp', captionKey: 'work.photo3' },
 ]
 
@@ -32,8 +32,8 @@ const beforeAfter: {
     height: 854,
   },
   {
-    src: '/images/equipo-rin-1000.webp',
-    srcSet: '/images/equipo-rin-640.webp 640w, /images/equipo-rin-1000.webp 1000w',
+    src: '/images/equipo-rin-2-1000.webp',
+    srcSet: '/images/equipo-rin-2-640.webp 640w, /images/equipo-rin-2-1000.webp 1000w',
     altKey: 'work.teamAlt',
     labelKey: 'work.team',
     width: 1000,

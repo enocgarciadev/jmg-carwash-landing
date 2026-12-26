@@ -1,13 +1,12 @@
-import { MapPin, Phone, Clock, ExternalLink, MessageCircle, Navigation } from 'lucide-react'
+import { MapPin, Phone, Clock, ExternalLink, Navigation } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
 import SocialLinks from './SocialLinks'
-import { LINKS, whatsappUrl } from '@/lib/links'
+import { LINKS } from '@/lib/links'
 import { useLanguage } from '../i18n/useLanguage'
 
 export default function LocationHours() {
   const { t } = useLanguage()
-  const whatsappHref = whatsappUrl(t('whatsapp.prefill'))
 
   const addressLines = t('location.address').split('\n')
 
@@ -45,7 +44,7 @@ export default function LocationHours() {
                   asChild
                   className="px-4 py-3 h-auto text-base font-semibold rounded-xl gap-2 group hover:bg-text-primary hover:shadow-xl hover:shadow-primary/30"
                 >
-                  <a href={LINKS.mapsListing} target="_blank" rel="noopener noreferrer">
+                  <a href={LINKS.mapsAddress} target="_blank" rel="noopener noreferrer">
                     <ExternalLink className="w-4 h-4" />
                     {t('location.googleMaps')}
                   </a>
@@ -118,15 +117,6 @@ export default function LocationHours() {
                       <p className="text-text-light/70 text-sm font-medium mb-1">{t('location.phoneLabel')}</p>
                       <a href={LINKS.phone} className="block text-text-light font-semibold transition-colors duration-300 hover:text-accent-bright">
                         {t('location.callLabel')}: {t('location.phone')}
-                      </a>
-                      <a
-                        href={whatsappHref}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 mt-1 text-accent-bright font-semibold hover:underline"
-                      >
-                        <MessageCircle className="w-4 h-4" />
-                        {t('location.whatsappLabel')}: {t('location.phoneWhatsapp')}
                       </a>
                     </div>
                   </div>
