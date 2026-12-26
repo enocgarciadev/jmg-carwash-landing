@@ -20,15 +20,16 @@ export const messages = {
     'nav.closeMenu': 'Cerrar menú',
 
     // Hero
-    'hero.label': 'Kendall · Miami',
-    'hero.title': 'Lavado a mano en Kendall.',
+    'hero.label': 'SW 8th St · Miami',
+    'hero.title': 'Lavado a mano en Miami.',
     'hero.highlight': 'Cuidado al detalle.',
     'hero.subtitle':
-      'Hand car wash en Kendall, Miami. Exterior · Interior · Detailing. Llegas, dejas el carro y te vas tranquilo.',
+      'Hand car wash en Miami. Exterior · Interior · Detailing. Llegas, dejas el carro y te vas tranquilo.',
     'hero.cta': 'Cómo llegar',
-    'hero.address': '6776 SW 117th Ave · En la Westar',
+    'hero.address': '9980 SW 8th St · En la Citgo',
+    'hero.moved': 'Nos mudamos: ya no estamos en la Westar de la 117 Ave.',
     'hero.hours': 'Todos los días · 8 a. m. – 7 p. m.',
-    'hero.whatsapp': 'Escríbenos',
+    'hero.call': 'Llámanos',
     'hero.photoAlt': 'Carro negro recién lavado a mano en JMG Carwash Corp',
 
     // Work gallery
@@ -75,7 +76,7 @@ export const messages = {
       'Negocio familiar, trato directo, en español o en inglés.',
     'about.benefit4.title': 'Fácil de encontrar',
     'about.benefit4.description':
-      'En la gasolinera Westar de la 117 Ave. Sin cita: llegas y te atendemos.',
+      'En la gasolinera Citgo de la SW 8th St. Sin cita: llegas y te atendemos.',
 
     // Services
     'services.title': 'Servicios',
@@ -131,18 +132,15 @@ export const messages = {
     'location.hoursLabel': 'Horario',
     'location.hours': 'Todos los días · 8 a. m. – 7 p. m.',
     'location.addressLabel': 'Dirección',
-    'location.address': '6776 SW 117th Ave\nMiami, FL 33183',
-    'location.reference': 'En la gasolinera Westar',
+    'location.address': '9980 SW 8th St\nMiami, FL 33174',
+    'location.reference': 'En la gasolinera Citgo',
     'location.phoneLabel': 'Contacto',
     'location.callLabel': 'Llamadas',
-    'location.whatsappLabel': 'WhatsApp',
     'location.phone': '(786) 337-2240',
-    'location.phoneWhatsapp': '(305) 992-9248',
     'location.getThere': 'Cómo llegar',
     'location.googleMaps': 'Google Maps',
     'location.appleMaps': 'Apple Maps',
     'location.waze': 'Waze',
-    'whatsapp.prefill': 'Hola, vi su página web y quiero lavar mi carro',
     'location.footer':
       'Sin cita previa. Te atendemos en orden de llegada.',
     'location.iframeTitle': 'Ubicación JMG Carwash Corp',
@@ -154,23 +152,23 @@ export const messages = {
     'faq.q2': '¿Cuánto cuesta lavar mi carro?',
     'faq.a2': 'Depende del tamaño: autos compactos y sedanes desde $25, SUVs desde $30, camionetas desde $35, camiones grandes desde $40 y camiones pesados o detailing desde $60.',
     'faq.q3': '¿Dónde están?',
-    'faq.a3': 'En la gasolinera Westar de la 6776 SW 117th Ave, Miami, FL 33183, en Kendall. Cerca de Kendale Lakes, Sunset y The Hammocks.',
+    'faq.a3': 'En la gasolinera Citgo, 9980 SW 8th St, Miami, FL 33174. Cerca de Sweetwater, Westchester y FIU. Ya no estamos en la Westar de la 117 Ave.',
     'faq.q4': '¿El lavado es a mano?',
     'faq.a4': 'Sí. Cada carro lo lava una persona, no un túnel: exterior, interior y detailing.',
     'faq.q5': '¿Lavan camionetas y camiones?',
     'faq.a5': 'Sí. Lavamos desde sedanes hasta camionetas full size, camiones grandes y camiones pesados.',
     'faq.q6': '¿Cómo los contacto?',
-    'faq.a6': 'Llámanos al (786) 337-2240 o escríbenos por WhatsApp al (305) 992-9248. Te atendemos en español o en inglés.',
+    'faq.a6': 'Llámanos al (786) 337-2240. Te atendemos en español o en inglés.',
 
     // Footer
-    'footer.tagline': 'Lavado a mano. Cuidado al detalle. · Kendall · Miami',
+    'footer.tagline': 'Lavado a mano. Cuidado al detalle. · Miami',
     'footer.copyright':
       '© {year} JMG Carwash Corp. Todos los derechos reservados.',
 
     // Meta
-    'meta.title': 'JMG Carwash Corp | Lavado a mano (hand car wash) en Kendall, Miami',
+    'meta.title': 'JMG Carwash Corp | Lavado a mano (hand car wash) en Miami',
     'meta.description':
-      'Lavado a mano (hand car wash) en Kendall, Miami. Exterior · Interior · Detailing en la Westar, 6776 SW 117th Ave. Todos los días de 8 a. m. a 7 p. m. Ven hoy, sin cita.',
+      'Lavado a mano (hand car wash) en Miami. Exterior · Interior · Detailing en la Citgo, 9980 SW 8th St. Todos los días de 8 a. m. a 7 p. m. Ven hoy, sin cita.',
 
     // Mobile bottom bar
     'mobileBar.call': 'Llamar',
@@ -193,15 +191,16 @@ export const messages = {
     'nav.closeMenu': 'Close menu',
 
     // Hero
-    'hero.label': 'Kendall · Miami',
+    'hero.label': 'SW 8th St · Miami',
     'hero.title': 'Hand Car Wash',
-    'hero.highlight': 'in Kendall, Miami.',
+    'hero.highlight': 'in Miami.',
     'hero.subtitle':
       'Hand washed, detailed with care. Exterior · Interior · Detailing. Drop off your car and relax.',
     'hero.cta': 'Get directions',
-    'hero.address': '6776 SW 117th Ave · At the Westar',
+    'hero.address': '9980 SW 8th St · At the Citgo',
+    'hero.moved': 'We moved: we are no longer at the Westar on 117th Ave.',
     'hero.hours': 'Every day · 8 a.m. – 7 p.m.',
-    'hero.whatsapp': 'Message us',
+    'hero.call': 'Call us',
     'hero.photoAlt': 'Black car freshly hand washed at JMG Carwash Corp',
 
     // Work gallery
@@ -248,7 +247,7 @@ export const messages = {
       'Family business, direct service, in Spanish or English.',
     'about.benefit4.title': 'Easy to find',
     'about.benefit4.description':
-      'At the Westar gas station on 117th Ave. No appointment: just drive in.',
+      'At the Citgo gas station on SW 8th St. No appointment: just drive in.',
 
     // Services
     'services.title': 'Services',
@@ -305,18 +304,15 @@ export const messages = {
     'location.hoursLabel': 'Hours',
     'location.hours': 'Every day · 8 a.m. – 7 p.m.',
     'location.addressLabel': 'Address',
-    'location.address': '6776 SW 117th Ave\nMiami, FL 33183',
-    'location.reference': 'At the Westar gas station',
+    'location.address': '9980 SW 8th St\nMiami, FL 33174',
+    'location.reference': 'At the Citgo gas station',
     'location.phoneLabel': 'Contact',
     'location.callLabel': 'Calls',
-    'location.whatsappLabel': 'WhatsApp',
     'location.phone': '(786) 337-2240',
-    'location.phoneWhatsapp': '(305) 992-9248',
     'location.getThere': 'Get directions',
     'location.googleMaps': 'Google Maps',
     'location.appleMaps': 'Apple Maps',
     'location.waze': 'Waze',
-    'whatsapp.prefill': 'Hi, I saw your website and want a car wash',
     'location.footer':
       'No appointment needed. First come, first served.',
     'location.iframeTitle': 'JMG Carwash Corp Location',
@@ -328,23 +324,23 @@ export const messages = {
     'faq.q2': 'How much does a car wash cost?',
     'faq.a2': 'It depends on the size: compact cars and sedans from $25, SUVs from $30, full-size trucks from $35, large trucks from $40, and heavy trucks or detailing from $60.',
     'faq.q3': 'Where are you located?',
-    'faq.a3': 'At the Westar gas station, 6776 SW 117th Ave, Miami, FL 33183, in Kendall. Close to Kendale Lakes, Sunset and The Hammocks.',
+    'faq.a3': 'At the Citgo gas station, 9980 SW 8th St, Miami, FL 33174. Close to Sweetwater, Westchester and FIU. We are no longer at the Westar on 117th Ave.',
     'faq.q4': 'Is it a hand car wash?',
     'faq.a4': 'Yes. Every car is washed by a person, not a tunnel: exterior, interior and detailing.',
     'faq.q5': 'Do you wash trucks?',
     'faq.a5': 'Yes. We wash everything from sedans to full-size pickups, large trucks and heavy trucks.',
     'faq.q6': 'How can I reach you?',
-    'faq.a6': 'Call (786) 337-2240 or message us on WhatsApp at (305) 992-9248. We speak Spanish and English.',
+    'faq.a6': 'Call (786) 337-2240. We speak Spanish and English.',
 
     // Footer
-    'footer.tagline': 'Hand washed. Detailed with care. · Kendall · Miami',
+    'footer.tagline': 'Hand washed. Detailed with care. · Miami',
     'footer.copyright':
       '© {year} JMG Carwash Corp. All rights reserved.',
 
     // Meta
-    'meta.title': 'JMG Carwash Corp | Hand Car Wash in Kendall, Miami',
+    'meta.title': 'JMG Carwash Corp | Hand Car Wash in Miami',
     'meta.description':
-      'Hand car wash in Kendall, Miami. Exterior · Interior · Detailing. At the Westar gas station, 6776 SW 117th Ave. Every day 8 a.m. – 7 p.m.',
+      'Hand car wash in Miami. Exterior · Interior · Detailing. At the Citgo gas station, 9980 SW 8th St. Every day 8 a.m. – 7 p.m.',
 
     // Mobile bottom bar
     'mobileBar.call': 'Call',
