@@ -1,8 +1,8 @@
-import { MapPin, Phone, Clock, ExternalLink, Navigation } from 'lucide-react'
+import { MapPin, Phone, Clock, ExternalLink, MessageCircle, Navigation } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
 import SocialLinks from './SocialLinks'
-import { LINKS } from '@/lib/links'
+import { LINKS, WHATSAPP_PHONE, whatsappUrl } from '@/lib/links'
 import { useLanguage } from '../i18n/useLanguage'
 
 export default function LocationHours() {
@@ -115,8 +115,21 @@ export default function LocationHours() {
                     </div>
                     <div>
                       <p className="text-text-light/70 text-sm font-medium mb-1">{t('location.phoneLabel')}</p>
-                      <a href={LINKS.phone} className="block text-text-light font-semibold transition-colors duration-300 hover:text-accent-bright">
-                        {t('location.callLabel')}: {t('location.phone')}
+                      <a
+                        href={LINKS.phone}
+                        aria-label={`${t('location.callLabel')}: ${t('location.phone')}`}
+                        className="block text-text-light text-2xl font-bold transition-colors duration-300 hover:text-accent-bright"
+                      >
+                        {t('location.phone')}
+                      </a>
+                      <a
+                        href={whatsappUrl(t('whatsapp.prefill'))}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 mt-1 py-1 text-sm text-text-light/70 hover:text-accent-bright hover:underline"
+                      >
+                        <MessageCircle className="w-4 h-4" aria-hidden="true" />
+                        {t('location.whatsappLabel')}: {WHATSAPP_PHONE}
                       </a>
                     </div>
                   </div>
