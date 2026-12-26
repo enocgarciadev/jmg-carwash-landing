@@ -29,7 +29,7 @@ export const messages = {
     'hero.address': '9980 SW 8th St · En la Citgo',
     'hero.moved': 'Nos mudamos: ya no estamos en la Westar de la 117 Ave.',
     'hero.hours': 'Todos los días · 8 a. m. – 7 p. m.',
-    'hero.call': 'Llámanos',
+    'hero.call': 'Llámanos: (786) 337-2240',
     'hero.photoAlt': 'Carro negro recién lavado a mano en JMG Carwash Corp',
 
     // Work gallery
@@ -137,10 +137,12 @@ export const messages = {
     'location.phoneLabel': 'Contacto',
     'location.callLabel': 'Llamadas',
     'location.phone': '(786) 337-2240',
+    'location.whatsappLabel': 'WhatsApp',
     'location.getThere': 'Cómo llegar',
     'location.googleMaps': 'Google Maps',
     'location.appleMaps': 'Apple Maps',
     'location.waze': 'Waze',
+    'whatsapp.prefill': 'Hola, vi su página web y quiero lavar mi carro',
     'location.footer':
       'Sin cita previa. Te atendemos en orden de llegada.',
     'location.iframeTitle': 'Ubicación JMG Carwash Corp',
@@ -158,7 +160,7 @@ export const messages = {
     'faq.q5': '¿Lavan camionetas y camiones?',
     'faq.a5': 'Sí. Lavamos desde sedanes hasta camionetas full size, camiones grandes y camiones pesados.',
     'faq.q6': '¿Cómo los contacto?',
-    'faq.a6': 'Llámanos al (786) 337-2240. Te atendemos en español o en inglés.',
+    'faq.a6': 'Llámanos al (786) 337-2240. También puedes escribirnos por WhatsApp al (305) 992-9248. Te atendemos en español o en inglés.',
 
     // Footer
     'footer.tagline': 'Lavado a mano. Cuidado al detalle. · Miami',
@@ -200,7 +202,7 @@ export const messages = {
     'hero.address': '9980 SW 8th St · At the Citgo',
     'hero.moved': 'We moved: we are no longer at the Westar on 117th Ave.',
     'hero.hours': 'Every day · 8 a.m. – 7 p.m.',
-    'hero.call': 'Call us',
+    'hero.call': 'Call (786) 337-2240',
     'hero.photoAlt': 'Black car freshly hand washed at JMG Carwash Corp',
 
     // Work gallery
@@ -309,10 +311,12 @@ export const messages = {
     'location.phoneLabel': 'Contact',
     'location.callLabel': 'Calls',
     'location.phone': '(786) 337-2240',
+    'location.whatsappLabel': 'WhatsApp',
     'location.getThere': 'Get directions',
     'location.googleMaps': 'Google Maps',
     'location.appleMaps': 'Apple Maps',
     'location.waze': 'Waze',
+    'whatsapp.prefill': 'Hi, I saw your website and want a car wash',
     'location.footer':
       'No appointment needed. First come, first served.',
     'location.iframeTitle': 'JMG Carwash Corp Location',
@@ -330,7 +334,7 @@ export const messages = {
     'faq.q5': 'Do you wash trucks?',
     'faq.a5': 'Yes. We wash everything from sedans to full-size pickups, large trucks and heavy trucks.',
     'faq.q6': 'How can I reach you?',
-    'faq.a6': 'Call (786) 337-2240. We speak Spanish and English.',
+    'faq.a6': 'Call (786) 337-2240. You can also message us on WhatsApp at (305) 992-9248. We speak Spanish and English.',
 
     // Footer
     'footer.tagline': 'Hand washed. Detailed with care. · Miami',

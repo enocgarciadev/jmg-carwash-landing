@@ -12,7 +12,14 @@ export const LINKS = {
   mapsEmbed: `https://www.google.com/maps?q=${ADDRESS}&output=embed`,
   appleMaps: `https://maps.apple.com/?q=JMG+Carwash&ll=${COORDS}`,
   waze: `https://waze.com/ul?ll=${COORDS}&navigate=yes`,
-  phone: 'tel:+17863372240',
+  phone: 'tel:+17863372240', // principal: el que más debe resaltar
   facebook: 'https://www.facebook.com/jmgcarwashmiami/',
   instagram: 'https://www.instagram.com/jmgcarwashmiami/',
 } as const
+
+// Número secundario: solo WhatsApp
+export const WHATSAPP_PHONE = '(305) 992-9248'
+
+export function whatsappUrl(message: string) {
+  return `https://wa.me/13059929248?text=${encodeURIComponent(message)}`
+}
