@@ -28,7 +28,7 @@ export const messages = {
     'hero.cta': 'Cómo llegar',
     'hero.address': '9980 SW 8th St · En la Citgo',
     'hero.moved': 'Nos mudamos: ya no estamos en la Westar de la 117 Ave.',
-    'hero.hours': 'Todos los días · 8 a. m. – 7 p. m.',
+    'hero.hours': 'Todos los días · 8 a. m. – 6 p. m.',
     'hero.call': 'Llámanos: (786) 337-2240',
     'hero.photoAlt': 'Carro negro recién lavado a mano en JMG Carwash Corp',
 
@@ -130,7 +130,7 @@ export const messages = {
     // Location
     'location.title': 'Dónde estamos',
     'location.hoursLabel': 'Horario',
-    'location.hours': 'Todos los días · 8 a. m. – 7 p. m.',
+    'location.hours': 'Todos los días · 8 a. m. – 6 p. m.',
     'location.addressLabel': 'Dirección',
     'location.address': '9980 SW 8th St\nMiami, FL 33174',
     'location.reference': 'En la gasolinera Citgo',
@@ -150,7 +150,7 @@ export const messages = {
     // FAQ
     'faq.title': 'Preguntas frecuentes',
     'faq.q1': '¿Necesito cita?',
-    'faq.a1': 'No. Llegas y te atendemos en orden de llegada, todos los días de 8 a. m. a 7 p. m.',
+    'faq.a1': 'No. Llegas y te atendemos en orden de llegada, todos los días de 8 a. m. a 6 p. m.',
     'faq.q2': '¿Cuánto cuesta lavar mi carro?',
     'faq.a2': 'Depende del tamaño: autos compactos y sedanes desde $25, SUVs desde $30, camionetas desde $35, camiones grandes desde $40 y camiones pesados o detailing desde $60.',
     'faq.q3': '¿Dónde están?',
@@ -170,7 +170,7 @@ export const messages = {
     // Meta
     'meta.title': 'JMG Carwash Corp | Lavado a mano (hand car wash) en Miami',
     'meta.description':
-      'Lavado a mano (hand car wash) en Miami. Exterior · Interior · Detailing en la Citgo, 9980 SW 8th St. Todos los días de 8 a. m. a 7 p. m. Ven hoy, sin cita.',
+      'Lavado a mano (hand car wash) en Miami. Exterior · Interior · Detailing en la Citgo, 9980 SW 8th St. Todos los días de 8 a. m. a 6 p. m. Ven hoy, sin cita.',
 
     // Mobile bottom bar
     'mobileBar.call': 'Llamar',
@@ -201,7 +201,7 @@ export const messages = {
     'hero.cta': 'Get directions',
     'hero.address': '9980 SW 8th St · At the Citgo',
     'hero.moved': 'We moved: we are no longer at the Westar on 117th Ave.',
-    'hero.hours': 'Every day · 8 a.m. – 7 p.m.',
+    'hero.hours': 'Every day · 8 a.m. – 6 p.m.',
     'hero.call': 'Call (786) 337-2240',
     'hero.photoAlt': 'Black car freshly hand washed at JMG Carwash Corp',
 
@@ -304,7 +304,7 @@ export const messages = {
     // Location
     'location.title': 'Where we are',
     'location.hoursLabel': 'Hours',
-    'location.hours': 'Every day · 8 a.m. – 7 p.m.',
+    'location.hours': 'Every day · 8 a.m. – 6 p.m.',
     'location.addressLabel': 'Address',
     'location.address': '9980 SW 8th St\nMiami, FL 33174',
     'location.reference': 'At the Citgo gas station',
@@ -324,7 +324,7 @@ export const messages = {
     // FAQ
     'faq.title': 'Frequently asked questions',
     'faq.q1': 'Do I need an appointment?',
-    'faq.a1': 'No. Just drive in, first come, first served, every day from 8 a.m. to 7 p.m.',
+    'faq.a1': 'No. Just drive in, first come, first served, every day from 8 a.m. to 6 p.m.',
     'faq.q2': 'How much does a car wash cost?',
     'faq.a2': 'It depends on the size: compact cars and sedans from $25, SUVs from $30, full-size trucks from $35, large trucks from $40, and heavy trucks or detailing from $60.',
     'faq.q3': 'Where are you located?',
@@ -344,7 +344,7 @@ export const messages = {
     // Meta
     'meta.title': 'JMG Carwash Corp | Hand Car Wash in Miami',
     'meta.description':
-      'Hand car wash in Miami. Exterior · Interior · Detailing. At the Citgo gas station, 9980 SW 8th St. Every day 8 a.m. – 7 p.m.',
+      'Hand car wash in Miami. Exterior · Interior · Detailing. At the Citgo gas station, 9980 SW 8th St. Every day 8 a.m. – 6 p.m.',
 
     // Mobile bottom bar
     'mobileBar.call': 'Call',
